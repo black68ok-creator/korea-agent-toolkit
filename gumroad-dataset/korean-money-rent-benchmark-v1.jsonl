@@ -1,0 +1,244 @@
+{"id": "kmr-0001", "task": "parse_korean_money", "input": {"text": "3억 2,500만 원"}, "expected": {"krw": 325000000, "approximate": false}, "category": "mixed"}
+{"id": "kmr-0002", "task": "parse_korean_money", "input": {"text": "삼천오백만원"}, "expected": {"krw": 35000000, "approximate": false}, "category": "sino_korean"}
+{"id": "kmr-0003", "task": "parse_korean_money", "input": {"text": "1.5조"}, "expected": {"krw": 1500000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0004", "task": "parse_korean_money", "input": {"text": "5만원"}, "expected": {"krw": 50000, "approximate": false}, "category": "arabic_unit"}
+{"id": "kmr-0005", "task": "parse_korean_money", "input": {"text": "₩12,000"}, "expected": {"krw": 12000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0006", "task": "parse_korean_money", "input": {"text": "2500만원대"}, "expected": {"krw": 25000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0007", "task": "parse_korean_money", "input": {"text": "전세가 2억 5천"}, "expected": {"krw": 250000000, "approximate": false}, "category": "implicit_man"}
+{"id": "kmr-0008", "task": "parse_korean_money", "input": {"text": "1억5천만원"}, "expected": {"krw": 150000000, "approximate": false}, "category": "mixed"}
+{"id": "kmr-0009", "task": "parse_korean_money", "input": {"text": "KRW 1,234,567"}, "expected": {"krw": 1234567, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0010", "task": "parse_korean_money", "input": {"text": "금 삼백만원정"}, "expected": {"krw": 3000000, "approximate": false}, "category": "formal"}
+{"id": "kmr-0011", "task": "parse_korean_money", "input": {"text": "약 300만원"}, "expected": {"krw": 3000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0012", "task": "parse_korean_money", "input": {"text": "-5만원"}, "expected": {"krw": -50000, "approximate": false}, "category": "negative"}
+{"id": "kmr-0013", "task": "parse_korean_money", "input": {"text": "이천삼백억 원"}, "expected": {"krw": 230000000000, "approximate": false}, "category": "sino_korean"}
+{"id": "kmr-0014", "task": "parse_korean_money", "input": {"text": "7천원"}, "expected": {"krw": 7000, "approximate": false}, "category": "arabic_unit"}
+{"id": "kmr-0015", "task": "parse_korean_money", "input": {"text": "십만원"}, "expected": {"krw": 100000, "approximate": false}, "category": "sino_korean"}
+{"id": "kmr-0016", "task": "parse_korean_money", "input": {"text": "만원"}, "expected": {"krw": 10000, "approximate": false}, "category": "unit_only"}
+{"id": "kmr-0017", "task": "parse_korean_money", "input": {"text": "백원"}, "expected": {"krw": 100, "approximate": false}, "category": "sino_korean"}
+{"id": "kmr-0018", "task": "parse_korean_money", "input": {"text": "3.5억"}, "expected": {"krw": 350000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0019", "task": "parse_korean_money", "input": {"text": "1조 2,000억"}, "expected": {"krw": 1200000000000, "approximate": false}, "category": "mixed"}
+{"id": "kmr-0020", "task": "parse_korean_money", "input": {"text": "두 개"}, "expected": {"krw": null, "approximate": false}, "category": "no_amount"}
+{"id": "kmr-0021", "task": "parse_korean_money", "input": {"text": "310,900,000,000원"}, "expected": {"krw": 310900000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0022", "task": "parse_korean_money", "input": {"text": "8,939억 2,492만"}, "expected": {"krw": 893924920000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0023", "task": "parse_korean_money", "input": {"text": "5,575만3,000원"}, "expected": {"krw": 55753000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0024", "task": "parse_korean_money", "input": {"text": "12조 747억 원"}, "expected": {"krw": 12074700000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0025", "task": "parse_korean_money", "input": {"text": "KRW 287,400,000,000"}, "expected": {"krw": 287400000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0026", "task": "parse_korean_money", "input": {"text": "KRW 61,521,800,000,000"}, "expected": {"krw": 61521800000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0027", "task": "parse_korean_money", "input": {"text": "12만 700"}, "expected": {"krw": 120700, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0028", "task": "parse_korean_money", "input": {"text": "₩584"}, "expected": {"krw": 584, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0029", "task": "parse_korean_money", "input": {"text": "KRW 9,299"}, "expected": {"krw": 9299, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0030", "task": "parse_korean_money", "input": {"text": "914,500원"}, "expected": {"krw": 914500, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0031", "task": "parse_korean_money", "input": {"text": "KRW 373,700,000,000"}, "expected": {"krw": 373700000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0032", "task": "parse_korean_money", "input": {"text": "9,293억 원"}, "expected": {"krw": 929300000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0033", "task": "parse_korean_money", "input": {"text": "239만원"}, "expected": {"krw": 2390000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0034", "task": "parse_korean_money", "input": {"text": "7,780억 9,812만"}, "expected": {"krw": 778098120000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0035", "task": "parse_korean_money", "input": {"text": "KRW 65,500"}, "expected": {"krw": 65500, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0036", "task": "parse_korean_money", "input": {"text": "3,000,000,000,000원"}, "expected": {"krw": 3000000000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0037", "task": "parse_korean_money", "input": {"text": "650,700,000,000원"}, "expected": {"krw": 650700000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0038", "task": "parse_korean_money", "input": {"text": "7,403억원"}, "expected": {"krw": 740300000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0039", "task": "parse_korean_money", "input": {"text": "KRW 2,000,000,000,000"}, "expected": {"krw": 2000000000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0040", "task": "parse_korean_money", "input": {"text": "육천백구십팔만원"}, "expected": {"krw": 61980000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0041", "task": "parse_korean_money", "input": {"text": "3,362만원"}, "expected": {"krw": 33620000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0042", "task": "parse_korean_money", "input": {"text": "3,373만 원"}, "expected": {"krw": 33730000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0043", "task": "parse_korean_money", "input": {"text": "KRW 44,449,400,000,000"}, "expected": {"krw": 44449400000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0044", "task": "parse_korean_money", "input": {"text": "₩606,440,000,000"}, "expected": {"krw": 606440000000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0045", "task": "parse_korean_money", "input": {"text": "434,012,110,000원"}, "expected": {"krw": 434012110000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0046", "task": "parse_korean_money", "input": {"text": "6,663만원"}, "expected": {"krw": 66630000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0047", "task": "parse_korean_money", "input": {"text": "1,262만원"}, "expected": {"krw": 12620000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0048", "task": "parse_korean_money", "input": {"text": "8조원"}, "expected": {"krw": 8000000000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0049", "task": "parse_korean_money", "input": {"text": "7,413억원"}, "expected": {"krw": 741300000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0050", "task": "parse_korean_money", "input": {"text": "₩81,940,000"}, "expected": {"krw": 81940000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0051", "task": "parse_korean_money", "input": {"text": "₩48,927,500,000,000"}, "expected": {"krw": 48927500000000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0052", "task": "parse_korean_money", "input": {"text": "19조 4,212억 원"}, "expected": {"krw": 19421200000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0053", "task": "parse_korean_money", "input": {"text": "KRW 260,210,580,000"}, "expected": {"krw": 260210580000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0054", "task": "parse_korean_money", "input": {"text": "2,208만원"}, "expected": {"krw": 22080000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0055", "task": "parse_korean_money", "input": {"text": "7,987만원"}, "expected": {"krw": 79870000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0056", "task": "parse_korean_money", "input": {"text": "₩126,700,000,000"}, "expected": {"krw": 126700000000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0057", "task": "parse_korean_money", "input": {"text": "61조 8,065억 원"}, "expected": {"krw": 61806500000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0058", "task": "parse_korean_money", "input": {"text": "42,057,000원"}, "expected": {"krw": 42057000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0059", "task": "parse_korean_money", "input": {"text": "칠천삼백칠십육억백오십오만원"}, "expected": {"krw": 737601550000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0060", "task": "parse_korean_money", "input": {"text": "구십사조오백십팔억 원"}, "expected": {"krw": 94051800000000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0061", "task": "parse_korean_money", "input": {"text": "₩584,300,000,000"}, "expected": {"krw": 584300000000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0062", "task": "parse_korean_money", "input": {"text": "육천백육십팔억칠천육백이십육만원"}, "expected": {"krw": 616876260000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0063", "task": "parse_korean_money", "input": {"text": "오천백이십육만 원"}, "expected": {"krw": 51260000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0064", "task": "parse_korean_money", "input": {"text": "7,081억원"}, "expected": {"krw": 708100000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0065", "task": "parse_korean_money", "input": {"text": "793,278,670,000원"}, "expected": {"krw": 793278670000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0066", "task": "parse_korean_money", "input": {"text": "KRW 509,985,470,000"}, "expected": {"krw": 509985470000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0067", "task": "parse_korean_money", "input": {"text": "₩93,369,600,000,000"}, "expected": {"krw": 93369600000000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0068", "task": "parse_korean_money", "input": {"text": "₩94,810"}, "expected": {"krw": 94810, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0069", "task": "parse_korean_money", "input": {"text": "438,955,940,000원"}, "expected": {"krw": 438955940000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0070", "task": "parse_korean_money", "input": {"text": "71조원"}, "expected": {"krw": 71000000000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0071", "task": "parse_korean_money", "input": {"text": "6,062억원"}, "expected": {"krw": 606200000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0072", "task": "parse_korean_money", "input": {"text": "육천팔백삼십육억원"}, "expected": {"krw": 683600000000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0073", "task": "parse_korean_money", "input": {"text": "₩40,240,000"}, "expected": {"krw": 40240000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0074", "task": "parse_korean_money", "input": {"text": "8,641만 4,000원"}, "expected": {"krw": 86414000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0075", "task": "parse_korean_money", "input": {"text": "₩14,470,000"}, "expected": {"krw": 14470000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0076", "task": "parse_korean_money", "input": {"text": "6,960만원"}, "expected": {"krw": 69600000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0077", "task": "parse_korean_money", "input": {"text": "9,251억 9,166만원"}, "expected": {"krw": 925191660000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0078", "task": "parse_korean_money", "input": {"text": "₩872,426,770,000"}, "expected": {"krw": 872426770000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0079", "task": "parse_korean_money", "input": {"text": "820억1,794만원"}, "expected": {"krw": 82017940000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0080", "task": "parse_korean_money", "input": {"text": "KRW 55,130"}, "expected": {"krw": 55130, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0081", "task": "parse_korean_money", "input": {"text": "십이조원"}, "expected": {"krw": 12000000000000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0082", "task": "parse_korean_money", "input": {"text": "KRW 73,820,010,000"}, "expected": {"krw": 73820010000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0083", "task": "parse_korean_money", "input": {"text": "141만원"}, "expected": {"krw": 1410000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0084", "task": "parse_korean_money", "input": {"text": "₩347,961,570,000"}, "expected": {"krw": 347961570000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0085", "task": "parse_korean_money", "input": {"text": "KRW 3,948"}, "expected": {"krw": 3948, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0086", "task": "parse_korean_money", "input": {"text": "6,704억원"}, "expected": {"krw": 670400000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0087", "task": "parse_korean_money", "input": {"text": "4,053억769만원"}, "expected": {"krw": 405307690000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0088", "task": "parse_korean_money", "input": {"text": "66,858,000원"}, "expected": {"krw": 66858000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0089", "task": "parse_korean_money", "input": {"text": "8,139만원"}, "expected": {"krw": 81390000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0090", "task": "parse_korean_money", "input": {"text": "8,882만5,000원"}, "expected": {"krw": 88825000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0091", "task": "parse_korean_money", "input": {"text": "₩18,590,000"}, "expected": {"krw": 18590000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0092", "task": "parse_korean_money", "input": {"text": "KRW 777,280,360,000"}, "expected": {"krw": 777280360000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0093", "task": "parse_korean_money", "input": {"text": "4,799억2,561만원"}, "expected": {"krw": 479925610000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0094", "task": "parse_korean_money", "input": {"text": "3,355억9,505만원"}, "expected": {"krw": 335595050000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0095", "task": "parse_korean_money", "input": {"text": "팔천백삼십팔만 원"}, "expected": {"krw": 81380000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0096", "task": "parse_korean_money", "input": {"text": "83,600,000원"}, "expected": {"krw": 83600000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0097", "task": "parse_korean_money", "input": {"text": "KRW 8,400"}, "expected": {"krw": 8400, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0098", "task": "parse_korean_money", "input": {"text": "KRW 59,515,780,000"}, "expected": {"krw": 59515780000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0099", "task": "parse_korean_money", "input": {"text": "이백이십사만사천 원"}, "expected": {"krw": 2244000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0100", "task": "parse_korean_money", "input": {"text": "143만5,000원"}, "expected": {"krw": 1435000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0101", "task": "parse_korean_money", "input": {"text": "92조 9,893억원"}, "expected": {"krw": 92989300000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0102", "task": "parse_korean_money", "input": {"text": "₩169,462,250,000"}, "expected": {"krw": 169462250000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0103", "task": "parse_korean_money", "input": {"text": "9만 9,750 원"}, "expected": {"krw": 99750, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0104", "task": "parse_korean_money", "input": {"text": "이천이십구억 원"}, "expected": {"krw": 202900000000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0105", "task": "parse_korean_money", "input": {"text": "42,000,000,000,000원"}, "expected": {"krw": 42000000000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0106", "task": "parse_korean_money", "input": {"text": "2,356억원"}, "expected": {"krw": 235600000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0107", "task": "parse_korean_money", "input": {"text": "KRW 6,000,000,000,000"}, "expected": {"krw": 6000000000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0108", "task": "parse_korean_money", "input": {"text": "구천칠백이십육억 원"}, "expected": {"krw": 972600000000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0109", "task": "parse_korean_money", "input": {"text": "KRW 86,940,000"}, "expected": {"krw": 86940000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0110", "task": "parse_korean_money", "input": {"text": "KRW 34,570,000"}, "expected": {"krw": 34570000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0111", "task": "parse_korean_money", "input": {"text": "966,500,000,000원"}, "expected": {"krw": 966500000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0112", "task": "parse_korean_money", "input": {"text": "84,955,000원"}, "expected": {"krw": 84955000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0113", "task": "parse_korean_money", "input": {"text": "6,218만원"}, "expected": {"krw": 62180000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0114", "task": "parse_korean_money", "input": {"text": "KRW 9,373,000"}, "expected": {"krw": 9373000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0115", "task": "parse_korean_money", "input": {"text": "KRW 890"}, "expected": {"krw": 890, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0116", "task": "parse_korean_money", "input": {"text": "KRW 116,800,000,000"}, "expected": {"krw": 116800000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0117", "task": "parse_korean_money", "input": {"text": "8,760억 8,104만 원"}, "expected": {"krw": 876081040000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0118", "task": "parse_korean_money", "input": {"text": "17,600,000원"}, "expected": {"krw": 17600000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0119", "task": "parse_korean_money", "input": {"text": "3,881만"}, "expected": {"krw": 38810000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0120", "task": "parse_korean_money", "input": {"text": "칠천백구십팔억팔천백이십팔만원"}, "expected": {"krw": 719881280000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0121", "task": "parse_korean_money", "input": {"text": "19,400,000,000원"}, "expected": {"krw": 19400000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0122", "task": "parse_korean_money", "input": {"text": "70조 2,454억"}, "expected": {"krw": 70245400000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0123", "task": "parse_korean_money", "input": {"text": "1조8,272억원"}, "expected": {"krw": 1827200000000, "approximate": false}, "category": "arabic_compact"}
+{"id": "kmr-0124", "task": "parse_korean_money", "input": {"text": "9,311억 원"}, "expected": {"krw": 931100000000, "approximate": false}, "category": "arabic_spaced"}
+{"id": "kmr-0125", "task": "parse_korean_money", "input": {"text": "구천이백구십칠만 원"}, "expected": {"krw": 92970000, "approximate": false}, "category": "sino"}
+{"id": "kmr-0126", "task": "parse_korean_money", "input": {"text": "KRW 25,100,000,000"}, "expected": {"krw": 25100000000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0127", "task": "parse_korean_money", "input": {"text": "₩55,360,000"}, "expected": {"krw": 55360000, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0128", "task": "parse_korean_money", "input": {"text": "KRW 388,540,430,000"}, "expected": {"krw": 388540430000, "approximate": false}, "category": "krw_code"}
+{"id": "kmr-0129", "task": "parse_korean_money", "input": {"text": "₩624,100"}, "expected": {"krw": 624100, "approximate": false}, "category": "symbol"}
+{"id": "kmr-0130", "task": "parse_korean_money", "input": {"text": "849,800,000,000원"}, "expected": {"krw": 849800000000, "approximate": false}, "category": "won_suffix"}
+{"id": "kmr-0131", "task": "parse_korean_money", "input": {"text": "23.8만 원"}, "expected": {"krw": 238000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0132", "task": "parse_korean_money", "input": {"text": "16.25조원"}, "expected": {"krw": 16250000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0133", "task": "parse_korean_money", "input": {"text": "5.6만"}, "expected": {"krw": 56000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0134", "task": "parse_korean_money", "input": {"text": "18.75만 원"}, "expected": {"krw": 187500, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0135", "task": "parse_korean_money", "input": {"text": "22.75조원"}, "expected": {"krw": 22750000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0136", "task": "parse_korean_money", "input": {"text": "6.8억"}, "expected": {"krw": 680000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0137", "task": "parse_korean_money", "input": {"text": "23.75조"}, "expected": {"krw": 23750000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0138", "task": "parse_korean_money", "input": {"text": "10.5만"}, "expected": {"krw": 105000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0139", "task": "parse_korean_money", "input": {"text": "29.75조 원"}, "expected": {"krw": 29750000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0140", "task": "parse_korean_money", "input": {"text": "26.2조 원"}, "expected": {"krw": 26200000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0141", "task": "parse_korean_money", "input": {"text": "11.25조"}, "expected": {"krw": 11250000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0142", "task": "parse_korean_money", "input": {"text": "4.25억 원"}, "expected": {"krw": 425000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0143", "task": "parse_korean_money", "input": {"text": "9.3조 원"}, "expected": {"krw": 9300000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0144", "task": "parse_korean_money", "input": {"text": "30.25조 원"}, "expected": {"krw": 30250000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0145", "task": "parse_korean_money", "input": {"text": "9.1조"}, "expected": {"krw": 9100000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0146", "task": "parse_korean_money", "input": {"text": "3.25억원"}, "expected": {"krw": 325000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0147", "task": "parse_korean_money", "input": {"text": "10.1만 원"}, "expected": {"krw": 101000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0148", "task": "parse_korean_money", "input": {"text": "2.3만원"}, "expected": {"krw": 23000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0149", "task": "parse_korean_money", "input": {"text": "8.4조원"}, "expected": {"krw": 8400000000000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0150", "task": "parse_korean_money", "input": {"text": "21.6만원"}, "expected": {"krw": 216000, "approximate": false}, "category": "decimal_unit"}
+{"id": "kmr-0151", "task": "parse_korean_money", "input": {"text": "4억3,100만원 가량"}, "expected": {"krw": 431000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0152", "task": "parse_korean_money", "input": {"text": "123만원 가량"}, "expected": {"krw": 1230000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0153", "task": "parse_korean_money", "input": {"text": "71억1,000만원쯤"}, "expected": {"krw": 7110000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0154", "task": "parse_korean_money", "input": {"text": "20억8,000만원 안팎"}, "expected": {"krw": 2080000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0155", "task": "parse_korean_money", "input": {"text": "24억9,000만원쯤"}, "expected": {"krw": 2490000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0156", "task": "parse_korean_money", "input": {"text": "819만원대"}, "expected": {"krw": 8190000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0157", "task": "parse_korean_money", "input": {"text": "3억4,500만원쯤"}, "expected": {"krw": 345000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0158", "task": "parse_korean_money", "input": {"text": "3억9,200만원 가량"}, "expected": {"krw": 392000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0159", "task": "parse_korean_money", "input": {"text": "17억9,000만원 안팎"}, "expected": {"krw": 1790000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0160", "task": "parse_korean_money", "input": {"text": "145만원 정도"}, "expected": {"krw": 1450000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0161", "task": "parse_korean_money", "input": {"text": "6억7,400만원대"}, "expected": {"krw": 674000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0162", "task": "parse_korean_money", "input": {"text": "2억9,000만원 정도"}, "expected": {"krw": 290000000, "approximate": true}, "category": "approximate"}
+{"id": "kmr-0163", "task": "parse_korean_rent", "input": {"text": "보증금 1000/65"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 650000, "maintenance_fee_krw": null}, "category": "slash_shorthand"}
+{"id": "kmr-0164", "task": "parse_korean_rent", "input": {"text": "전세 3.5억"}, "expected": {"lease_type": "jeonse", "deposit_krw": 350000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0165", "task": "parse_korean_rent", "input": {"text": "월세 5000에 120 관리비 15"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 1200000, "maintenance_fee_krw": 150000}, "category": "e_connector"}
+{"id": "kmr-0166", "task": "parse_korean_rent", "input": {"text": "반전세 2억/40"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 200000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0167", "task": "parse_korean_rent", "input": {"text": "1000/65"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 650000, "maintenance_fee_krw": null}, "category": "slash_shorthand"}
+{"id": "kmr-0168", "task": "parse_korean_rent", "input": {"text": "월세 50/50"}, "expected": {"lease_type": "wolse", "deposit_krw": 500000, "monthly_rent_krw": 500000, "maintenance_fee_krw": null}, "category": "slash_shorthand"}
+{"id": "kmr-0169", "task": "parse_korean_rent", "input": {"text": "전세 2억 5천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 250000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0170", "task": "parse_korean_rent", "input": {"text": "관리비 없음 월세 300/30"}, "expected": {"lease_type": "wolse", "deposit_krw": 3000000, "monthly_rent_krw": 300000, "maintenance_fee_krw": 0}, "category": "maintenance"}
+{"id": "kmr-0171", "task": "parse_korean_rent", "input": {"text": "월세 1억/100 관리비 10만원"}, "expected": {"lease_type": "wolse", "deposit_krw": 100000000, "monthly_rent_krw": 1000000, "maintenance_fee_krw": 100000}, "category": "maintenance"}
+{"id": "kmr-0172", "task": "parse_korean_rent", "input": {"text": "보증금 5천만원 월세 60만원"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "labeled"}
+{"id": "kmr-0173", "task": "parse_korean_rent", "input": {"text": "월세 500/45/5"}, "expected": {"lease_type": "wolse", "deposit_krw": 5000000, "monthly_rent_krw": 450000, "maintenance_fee_krw": 50000}, "category": "triple_slash"}
+{"id": "kmr-0174", "task": "parse_korean_rent", "input": {"text": "전세 1억"}, "expected": {"lease_type": "jeonse", "deposit_krw": 100000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0175", "task": "parse_korean_rent", "input": {"text": "전세: 14억 1천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 1410000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0176", "task": "parse_korean_rent", "input": {"text": "월세 2000/120 관리비 7"}, "expected": {"lease_type": "wolse", "deposit_krw": 20000000, "monthly_rent_krw": 1200000, "maintenance_fee_krw": 70000}, "category": "slash"}
+{"id": "kmr-0177", "task": "parse_korean_rent", "input": {"text": "20000에 100 관리비 없음"}, "expected": {"lease_type": "wolse", "deposit_krw": 200000000, "monthly_rent_krw": 1000000, "maintenance_fee_krw": 0}, "category": "e"}
+{"id": "kmr-0178", "task": "parse_korean_rent", "input": {"text": "월세 1000에 80"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 800000, "maintenance_fee_krw": null}, "category": "e"}
+{"id": "kmr-0179", "task": "parse_korean_rent", "input": {"text": "200만/60만"}, "expected": {"lease_type": "wolse", "deposit_krw": 2000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0180", "task": "parse_korean_rent", "input": {"text": "반전세 25000만/50만"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0181", "task": "parse_korean_rent", "input": {"text": "월세 10000에 65"}, "expected": {"lease_type": "wolse", "deposit_krw": 100000000, "monthly_rent_krw": 650000, "maintenance_fee_krw": null}, "category": "e"}
+{"id": "kmr-0182", "task": "parse_korean_rent", "input": {"text": "전세: 9억 2천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 920000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0183", "task": "parse_korean_rent", "input": {"text": "3000만/70만 관리비 15"}, "expected": {"lease_type": "wolse", "deposit_krw": 30000000, "monthly_rent_krw": 700000, "maintenance_fee_krw": 150000}, "category": "unit_slash"}
+{"id": "kmr-0184", "task": "parse_korean_rent", "input": {"text": "반전세 25000만/50만 관리비 없음"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 0}, "category": "banjeonse"}
+{"id": "kmr-0185", "task": "parse_korean_rent", "input": {"text": "전세보증금 3억 5천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 350000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0186", "task": "parse_korean_rent", "input": {"text": "월세 5000/40"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0187", "task": "parse_korean_rent", "input": {"text": "반전세 30000에 40 관리비 7"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 300000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 70000}, "category": "banjeonse"}
+{"id": "kmr-0188", "task": "parse_korean_rent", "input": {"text": "보증금 5000/55"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 550000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0189", "task": "parse_korean_rent", "input": {"text": "전세보증금 4억 3천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 430000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0190", "task": "parse_korean_rent", "input": {"text": "월세 200/25 관리비 8"}, "expected": {"lease_type": "wolse", "deposit_krw": 2000000, "monthly_rent_krw": 250000, "maintenance_fee_krw": 80000}, "category": "slash"}
+{"id": "kmr-0191", "task": "parse_korean_rent", "input": {"text": "보증금 500에 45"}, "expected": {"lease_type": "wolse", "deposit_krw": 5000000, "monthly_rent_krw": 450000, "maintenance_fee_krw": null}, "category": "e"}
+{"id": "kmr-0192", "task": "parse_korean_rent", "input": {"text": "보증금 15000만/40만 관리비 없음"}, "expected": {"lease_type": "wolse", "deposit_krw": 150000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 0}, "category": "unit_slash"}
+{"id": "kmr-0193", "task": "parse_korean_rent", "input": {"text": "월세 5000/60 관리비 3"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": 30000}, "category": "slash"}
+{"id": "kmr-0194", "task": "parse_korean_rent", "input": {"text": "1000에 120 관리비 없음"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 1200000, "maintenance_fee_krw": 0}, "category": "e"}
+{"id": "kmr-0195", "task": "parse_korean_rent", "input": {"text": "보증금 1000만/25만"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 250000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0196", "task": "parse_korean_rent", "input": {"text": "전세: 4억 5천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 450000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0197", "task": "parse_korean_rent", "input": {"text": "1000에 40 관리비 15"}, "expected": {"lease_type": "wolse", "deposit_krw": 10000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 150000}, "category": "e"}
+{"id": "kmr-0198", "task": "parse_korean_rent", "input": {"text": "20000/70"}, "expected": {"lease_type": "wolse", "deposit_krw": 200000000, "monthly_rent_krw": 700000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0199", "task": "parse_korean_rent", "input": {"text": "5000만/60만"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0200", "task": "parse_korean_rent", "input": {"text": "전세보증금 3억 8천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 380000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0201", "task": "parse_korean_rent", "input": {"text": "반전세 15000만/60만"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 150000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0202", "task": "parse_korean_rent", "input": {"text": "반전세 25000/50 관리비 8"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 80000}, "category": "banjeonse"}
+{"id": "kmr-0203", "task": "parse_korean_rent", "input": {"text": "전세보증금 6억"}, "expected": {"lease_type": "jeonse", "deposit_krw": 600000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0204", "task": "parse_korean_rent", "input": {"text": "보증금 100에 90"}, "expected": {"lease_type": "wolse", "deposit_krw": 1000000, "monthly_rent_krw": 900000, "maintenance_fee_krw": null}, "category": "e"}
+{"id": "kmr-0205", "task": "parse_korean_rent", "input": {"text": "월세 10000에 40 관리비 10"}, "expected": {"lease_type": "wolse", "deposit_krw": 100000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 100000}, "category": "e"}
+{"id": "kmr-0206", "task": "parse_korean_rent", "input": {"text": "반전세 25000만/60만"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0207", "task": "parse_korean_rent", "input": {"text": "100만/30만"}, "expected": {"lease_type": "wolse", "deposit_krw": 1000000, "monthly_rent_krw": 300000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0208", "task": "parse_korean_rent", "input": {"text": "반전세 2억/60만"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 200000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0209", "task": "parse_korean_rent", "input": {"text": "전세: 3억 1천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 310000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0210", "task": "parse_korean_rent", "input": {"text": "전세 8억 1천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 810000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0211", "task": "parse_korean_rent", "input": {"text": "전세: 3억 8천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 380000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0212", "task": "parse_korean_rent", "input": {"text": "월세 2억/50만"}, "expected": {"lease_type": "wolse", "deposit_krw": 200000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0213", "task": "parse_korean_rent", "input": {"text": "월세 5000에 40 관리비 없음"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 0}, "category": "e"}
+{"id": "kmr-0214", "task": "parse_korean_rent", "input": {"text": "전세보증금 15억 8천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 1580000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0215", "task": "parse_korean_rent", "input": {"text": "보증금 300만/35만"}, "expected": {"lease_type": "wolse", "deposit_krw": 3000000, "monthly_rent_krw": 350000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0216", "task": "parse_korean_rent", "input": {"text": "전세보증금 14억 3천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 1430000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0217", "task": "parse_korean_rent", "input": {"text": "월세 3000에 50 관리비 10"}, "expected": {"lease_type": "wolse", "deposit_krw": 30000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 100000}, "category": "e"}
+{"id": "kmr-0218", "task": "parse_korean_rent", "input": {"text": "반전세 15000/50 관리비 3"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 150000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 30000}, "category": "banjeonse"}
+{"id": "kmr-0219", "task": "parse_korean_rent", "input": {"text": "300에 100 관리비 12"}, "expected": {"lease_type": "wolse", "deposit_krw": 3000000, "monthly_rent_krw": 1000000, "maintenance_fee_krw": 120000}, "category": "e"}
+{"id": "kmr-0220", "task": "parse_korean_rent", "input": {"text": "보증금 10000/120 관리비 12"}, "expected": {"lease_type": "wolse", "deposit_krw": 100000000, "monthly_rent_krw": 1200000, "maintenance_fee_krw": 120000}, "category": "slash"}
+{"id": "kmr-0221", "task": "parse_korean_rent", "input": {"text": "반전세 30000에 50"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 300000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": null}, "category": "banjeonse"}
+{"id": "kmr-0222", "task": "parse_korean_rent", "input": {"text": "월세 3000/50"}, "expected": {"lease_type": "wolse", "deposit_krw": 30000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0223", "task": "parse_korean_rent", "input": {"text": "전세 12억 3천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 1230000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0224", "task": "parse_korean_rent", "input": {"text": "반전세 30000/40 관리비 10"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 300000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 100000}, "category": "banjeonse"}
+{"id": "kmr-0225", "task": "parse_korean_rent", "input": {"text": "월세 100/35"}, "expected": {"lease_type": "wolse", "deposit_krw": 1000000, "monthly_rent_krw": 350000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0226", "task": "parse_korean_rent", "input": {"text": "반전세 15000/50 관리비 20"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 150000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 200000}, "category": "banjeonse"}
+{"id": "kmr-0227", "task": "parse_korean_rent", "input": {"text": "전세 8억 2천"}, "expected": {"lease_type": "jeonse", "deposit_krw": 820000000, "monthly_rent_krw": 0, "maintenance_fee_krw": null}, "category": "jeonse"}
+{"id": "kmr-0228", "task": "parse_korean_rent", "input": {"text": "보증금 15000에 100"}, "expected": {"lease_type": "wolse", "deposit_krw": 150000000, "monthly_rent_krw": 1000000, "maintenance_fee_krw": null}, "category": "e"}
+{"id": "kmr-0229", "task": "parse_korean_rent", "input": {"text": "월세 500만/150만"}, "expected": {"lease_type": "wolse", "deposit_krw": 5000000, "monthly_rent_krw": 1500000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0230", "task": "parse_korean_rent", "input": {"text": "보증금 10000/35 관리비 7"}, "expected": {"lease_type": "wolse", "deposit_krw": 100000000, "monthly_rent_krw": 350000, "maintenance_fee_krw": 70000}, "category": "slash"}
+{"id": "kmr-0231", "task": "parse_korean_rent", "input": {"text": "200/90"}, "expected": {"lease_type": "wolse", "deposit_krw": 2000000, "monthly_rent_krw": 900000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0232", "task": "parse_korean_rent", "input": {"text": "반전세 25000에 40 관리비 15"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 150000}, "category": "banjeonse"}
+{"id": "kmr-0233", "task": "parse_korean_rent", "input": {"text": "보증금 3000만/30만 관리비 7"}, "expected": {"lease_type": "wolse", "deposit_krw": 30000000, "monthly_rent_krw": 300000, "maintenance_fee_krw": 70000}, "category": "unit_slash"}
+{"id": "kmr-0234", "task": "parse_korean_rent", "input": {"text": "3000만/25만"}, "expected": {"lease_type": "wolse", "deposit_krw": 30000000, "monthly_rent_krw": 250000, "maintenance_fee_krw": null}, "category": "unit_slash"}
+{"id": "kmr-0235", "task": "parse_korean_rent", "input": {"text": "반전세 15000만/60만 관리비 12"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 150000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": 120000}, "category": "banjeonse"}
+{"id": "kmr-0236", "task": "parse_korean_rent", "input": {"text": "반전세 30000에 30 관리비 20"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 300000000, "monthly_rent_krw": 300000, "maintenance_fee_krw": 200000}, "category": "banjeonse"}
+{"id": "kmr-0237", "task": "parse_korean_rent", "input": {"text": "반전세 25000만/40만 관리비 20"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": 200000}, "category": "banjeonse"}
+{"id": "kmr-0238", "task": "parse_korean_rent", "input": {"text": "반전세 25000/50 관리비 12"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 250000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 120000}, "category": "banjeonse"}
+{"id": "kmr-0239", "task": "parse_korean_rent", "input": {"text": "보증금 500/25 관리비 8"}, "expected": {"lease_type": "wolse", "deposit_krw": 5000000, "monthly_rent_krw": 250000, "maintenance_fee_krw": 80000}, "category": "slash"}
+{"id": "kmr-0240", "task": "parse_korean_rent", "input": {"text": "2000/60 관리비 3"}, "expected": {"lease_type": "wolse", "deposit_krw": 20000000, "monthly_rent_krw": 600000, "maintenance_fee_krw": 30000}, "category": "slash"}
+{"id": "kmr-0241", "task": "parse_korean_rent", "input": {"text": "보증금 500만/30만 관리비 20"}, "expected": {"lease_type": "wolse", "deposit_krw": 5000000, "monthly_rent_krw": 300000, "maintenance_fee_krw": 200000}, "category": "unit_slash"}
+{"id": "kmr-0242", "task": "parse_korean_rent", "input": {"text": "300/40"}, "expected": {"lease_type": "wolse", "deposit_krw": 3000000, "monthly_rent_krw": 400000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0243", "task": "parse_korean_rent", "input": {"text": "보증금 5000/65"}, "expected": {"lease_type": "wolse", "deposit_krw": 50000000, "monthly_rent_krw": 650000, "maintenance_fee_krw": null}, "category": "slash"}
+{"id": "kmr-0244", "task": "parse_korean_rent", "input": {"text": "반전세 20000/50 관리비 5"}, "expected": {"lease_type": "banjeonse", "deposit_krw": 200000000, "monthly_rent_krw": 500000, "maintenance_fee_krw": 50000}, "category": "banjeonse"}

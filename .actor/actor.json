@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "korea-agent-toolkit",
+  "title": "Korea Agent Toolkit MCP Server",
+  "description": "MCP server + REST API with deterministic Korean localization tools: Korean money parsing, jeonse/wolse lease parsing, pyeong-sqm conversion, Korean public holidays & business days (2024-2027), business registration number checksum, Revised Romanization.",
+  "version": "1.0",
+  "usesStandbyMode": true,
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 0,
+    "memoryMbytes": 512
+  },
+  "meta": {
+    "templateId": "python-empty"
+  }
+}
