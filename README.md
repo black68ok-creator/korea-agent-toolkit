@@ -81,3 +81,10 @@ pytest -q
 ## License
 
 Proprietary / all rights reserved (update before publishing).
+
+<!-- gumroad-store-links -->
+## Related kits on Gumroad / 관련 Gumroad 키트
+
+- **Korean Money & Rent Benchmark Dataset v1** ($9): structured KRW money & jeonse/wolse rent data with a verified schema (JSON/CSV, agent-ready) — [apricotgeranium.gumroad.com/l/ulwjju](https://apricotgeranium.gumroad.com/l/ulwjju)
+- **The 2026 AI Agent Economy Playbook** ($19): monetization, distribution, and agent customers — [apricotgeranium.gumroad.com/l/wtrmjv](https://apricotgeranium.gumroad.com/l/wtrmjv)
+- **All products / 전체 상품**: [apricotgeranium.gumroad.com](https://apricotgeranium.gumroad.com)
