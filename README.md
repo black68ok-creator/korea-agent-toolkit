@@ -1,5 +1,23 @@
 # Korea Agent Toolkit — Korean localization tools for AI agents (MCP + REST)
 
+
+<!-- growth-hook-20261227 -->
+> **LLMs misread Korean money and lease shorthand.** `3억 2,500만 원` and `월세 5000에 120` are easy to parse wrong if the model guesses the 만/억 units or the 만원 convention in `1000/65`.
+>
+> **한국어 금액과 임대차 줄임말은 모델이 자주 틀립니다.** `3억 2,500만 원`, `월세 5000에 120`, `1000/65`처럼 만·억 단위와 만원 관례를 추측하면 금액이 달라집니다.
+
+**Quickstart / 빠른 시작:**
+
+```bash
+pip install -r requirements.txt
+python server.py
+curl "localhost:8000/v1/parse-korean-money?text=삼천오백만원"
+curl -X POST localhost:8000/v1/parse-korean-rent -H 'content-type: application/json' -d '{"text":"보증금 1000/65"}'
+```
+
+- **Matching dataset ($9) / 관련 데이터셋:** [Korean Money & Rent Benchmark Dataset v1](https://apricotgeranium.gumroad.com/l/ulwjju)
+- **Free starter ($0) / 무료 스타터:** [Free AI Agent Quickstart Pack v1](https://apricotgeranium.gumroad.com/l/gdzrd)
+
 Give your AI agent reliable, **deterministic** answers to Korean-specific questions that LLMs often get wrong:
 Korean money expressions, jeonse/wolse lease shorthand, pyeong ↔ m² conversion, Korean public holidays and business days,
 business registration number validation, and official Revised Romanization.
